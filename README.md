@@ -1,17 +1,6 @@
 Hi, I'm Habiba Samy  
 
-AI Engineer | CS & AI Student | Problem Solver  
-Passionate about Machine Learning, Deep Learning, and Computer Vision.  
-Experienced in building intelligent systems and applying algorithms to solve real-world problems.  
-
-
-🧠 About Me  
-🎓 3rd-year CS & AI student  
-💻 Skilled in Python, R, C++, Java, JavaScript 
-🤖 Passionate about AI, ML, DL, Computer Vision ,nlp 
-📊 Love working on EDA, Model Training, and Optimization
-🚀 Exploring Real-world AI projects and deploying intelligent applications  
-
+AI Engineer and Computer Science amp; AI student with a strong foundation in machine learning, deep learning, and natural language processing. I focus on building practical, end-to-end AI solutions, particularly LLM-powered applications, RAG, and conversational AI, with a careful approach to evaluation and performance. Skilled in Python, PyTorch, TensorFlow, and modern LLM tooling, and fluent in English and Arabic. I’m eager to grow through real-world AI engineering work and to contribute to teams building reliable, impactful AI systems. 
 
 🛠 Skills  
 
