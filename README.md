@@ -179,7 +179,7 @@ currently: Going deeper into Transformers & LLM applications
 
 <img src="https://streak-stats.demolab.com?user=habiba33-8&theme=dark&background=0d1117&ring=F472B6&fire=F472B6&currStreakLabel=F472B6&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d&border=30363d" alt="streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=habiba33-8&bg_color=0d1117&color=F472B6&line=F472B6&point=c9d1d9&area=true&area_color=F472B6&hide_border=true&title_color=F472B6" alt="activity graph" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=habiba33-8&theme=github_dark" alt="activity graph" width="95%" />
 
 </div>
 
