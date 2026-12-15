@@ -61,7 +61,7 @@ currently: Going deeper into Transformers & LLM applications
 
 <!-- ============ Project 1 ============ -->
 <td width="100%" valign="top" align="center">
-  <a href="https://github.com/habiba33-8"><img src="./transformer.svg" alt="Transformer From Scratch" width="480" /></a>
+  <a href="https://github.com/habiba33-8"><img src="./transformer.svg" alt="Transformer From Scratch" width="100%" /></a>
   <h3>🧠 Transformer From Scratch</h3>
   <sub><b>"Attention Is All You Need"</b> implemented in PyTorch</sub>
   <br/><br/>
@@ -84,7 +84,7 @@ currently: Going deeper into Transformers & LLM applications
 
 <!-- ============ Project 2 ============ -->
 <td width="100%" valign="top" align="center">
-  <a href="https://github.com/habiba33-8"><img src="./fitguide.svg" alt="FitGuide AI" width="480" /></a>
+  <a href="https://github.com/habiba33-8"><img src="./fitguide.svg" alt="FitGuide AI" width="100%" /></a>
   <h3>💪 FitGuide AI</h3>
   <sub><b>Full-stack</b> AI fitness & nutrition assistant</sub>
   <br/><br/>
@@ -108,7 +108,7 @@ currently: Going deeper into Transformers & LLM applications
 
 <!-- ============ Project 3 ============ -->
 <td width="100%" valign="top" align="center">
-  <a href="https://github.com/habiba33-8"><img src="./floodguard.svg" alt="FloodGuard AI" width="480" /></a>
+  <a href="https://github.com/habiba33-8"><img src="./floodguard.svg" alt="FloodGuard AI" width="100%" /></a>
   <h3>🌊 FloodGuard AI</h3>
   <sub><b>Real-time</b> flood risk prediction · <i>team project</i></sub>
   <br/><br/>
