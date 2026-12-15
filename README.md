@@ -60,19 +60,20 @@ currently: Going deeper into Transformers & LLM applications
 <tr>
 
 <!-- ============ Project 1 ============ -->
-<td width="100%" valign="top" align="center">
+<td width="40%" valign="top" align="center">
   <a href="https://github.com/habiba33-8"><img src="./transformer.svg" alt="Transformer From Scratch" width="100%" /></a>
+</td>
+<td width="60%" valign="top">
   <h3>🧠 Transformer From Scratch</h3>
   <sub><b>"Attention Is All You Need"</b> implemented in PyTorch</sub>
   <br/><br/>
-  <div align="left">
 
   ✨ Self-/Multi-Head Attention, Encoder–Decoder, Positional Encoding<br/>
   🌍 English → German translation on Multi30k<br/>
   📈 **BLEU 26.4** · **Perplexity 9.8**<br/>
   📊 Attention visualizations & training graphs
 
-  </div>
+  <br/><br/>
   <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=F472B6" />
   <img src="https://img.shields.io/badge/PyTorch-21262d?style=flat-square&logo=pytorch&logoColor=F472B6" />
   <img src="https://img.shields.io/badge/NLP-21262d?style=flat-square" />
@@ -83,19 +84,20 @@ currently: Going deeper into Transformers & LLM applications
 <tr>
 
 <!-- ============ Project 2 ============ -->
-<td width="100%" valign="top" align="center">
+<td width="40%" valign="top" align="center">
   <a href="https://github.com/habiba33-8"><img src="./fitguide.svg" alt="FitGuide AI" width="100%" /></a>
+</td>
+<td width="60%" valign="top">
   <h3>💪 FitGuide AI</h3>
   <sub><b>Full-stack</b> AI fitness & nutrition assistant</sub>
   <br/><br/>
-  <div align="left">
 
   🤖 RAG chatbot with cited sources (BM25)<br/>
   🎯 Retrieval hit@1 **0.92** vs 0.64 baseline<br/>
   🛡️ LLM suggests, code verifies safety<br/>
   📸 Meal logging by text & photo · **55** tests
 
-  </div>
+  <br/><br/>
   <img src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=F472B6" />
   <img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=F472B6" />
   <img src="https://img.shields.io/badge/LLMs-21262d?style=flat-square" />
@@ -107,19 +109,20 @@ currently: Going deeper into Transformers & LLM applications
 <tr>
 
 <!-- ============ Project 3 ============ -->
-<td width="100%" valign="top" align="center">
+<td width="40%" valign="top" align="center">
   <a href="https://github.com/habiba33-8"><img src="./floodguard.svg" alt="FloodGuard AI" width="100%" /></a>
+</td>
+<td width="60%" valign="top">
   <h3>🌊 FloodGuard AI</h3>
   <sub><b>Real-time</b> flood risk prediction · <i>team project</i></sub>
   <br/><br/>
-  <div align="left">
 
   📡 Live sensor data pipeline<br/>
   📉 4 regression models compared, **R² 0.90**<br/>
   🖥️ Interactive analytics dashboard<br/>
   🚨 Real-time alerts for community risk mitigation
 
-  </div>
+  <br/><br/>
   <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=F472B6" />
   <img src="https://img.shields.io/badge/Streamlit-21262d?style=flat-square&logo=streamlit&logoColor=F472B6" />
   <img src="https://img.shields.io/badge/ML-21262d?style=flat-square" />
