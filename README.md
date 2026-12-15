@@ -29,13 +29,13 @@
 
 ```yaml
 name: Habiba Samy Mohamed
-role: AI Engineer (in the making)
+role: AI Engineer 
 education: B.Sc. Computer Science & AI, Al-Ryada University (CGPA 3.65)
 location: Menoufia, Egypt 🇪🇬
 leading: AI Team Co-Leader @ Microsoft Student Club
 mentorship: Deloitte NextStep Program (Mentee)
 focus: [LLMs, RAG, NLP, Computer Vision]
-currently: Going deeper into Transformers & LLM applications
+currently: Going deeper into LLM applications
 ```
 
 </td>
